@@ -1,0 +1,17 @@
+$kind: http-request
+name: Update Produto
+method: PUT
+url: '{{baseUrl}}/produtos/:id'
+order: 2000
+description: Updates an existing product by its ID.
+pathVariables:
+  - key: id
+    value: '1'
+    description: The unique identifier of the product to update.
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test("Status code is 200", function () {
+          pm.response.to.have.status(200);
+      });

@@ -1,0 +1,8 @@
+$kind: collection
+name: Estoque API
+description: |-
+  Simple inventory (estoque) control API built with Express.js.
+  All requests use the {{baseUrl}} variable (default: http://localhost:3000).
+variables:
+  - key: baseUrl
+    value: 'http://localhost:3000'

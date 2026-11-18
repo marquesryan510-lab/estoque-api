@@ -1,0 +1,13 @@
+$kind: http-request
+name: Create Produto
+method: POST
+url: '{{baseUrl}}/produtos'
+order: 1000
+description: Creates a new product in the inventory.
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test("Status code is 200", function () {
+          pm.response.to.have.status(200);
+      });
